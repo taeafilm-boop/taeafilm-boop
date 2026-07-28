@@ -1,7 +1,7 @@
 # 💄 박태아 (Tae-a Park) | Beauty Category MD
 
 > **데이터 기반 소싱과 파트너십으로 남성 뷰티 카테고리를 성장시킵니다.**  
-> 주요 파트너: 오브제 · 비레디 · 다슈 · 우르오스 · 토리든 포맨 · 라운드랩 · 스킨1004 · JD.com
+> 주요 파트너: 오브제 · 무칸 · 다슈 · 우르오스 · 엠도씨 · 브리올 · AHC · JD.com
 
 - **Email:** taeafilm@gmail.com
 - **Instagram:** https://www.instagram.com/shingofilm
