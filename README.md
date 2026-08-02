@@ -162,6 +162,8 @@ flowchart TD
 
 ---
 
+---
+
 ### 6. Python 기반 H&B 실시간 트렌드 모니터링 자동화
 올리브영 등 주요 H&B 채널의 인기 상품 순위·리뷰 증감·가격 변동을 **Python 웹 크롤러**로 100% 자동화했습니다.
 
@@ -169,6 +171,15 @@ flowchart TD
 - **데이터 수집:** Playwright로 베스트 상품 리뷰 수 및 프로모션 실시간 추출
 - **이벤트 감지:** 전일 대비 순위 등락·리뷰 급증·가격 인하를 분석해 **Slack으로 실시간 알림**
 - **데이터 파이프라인:** Google Sheets API 자동 적재 → 전 팀원 공유 **실시간 대시보드** 구축
+
+<br>
+
+<!-- 레포지토리 연결 랜딩 버튼 -->
+<a href="https://github.com/taeafilm-boop/oliveyoung-monitor" target="_blank">
+  <img src="https://img.shields.io/badge/🔍_프로젝트_상세_보기-181717?style=for-the-badge&logo=github&logoColor=white" alt="프로젝트 상세 보기">
+</a>
+
+<br><br>
 
 > 🚨 **[H&B 모니터링] 금일 멘즈케어 급상승 TOP 5 감지 알림** 🚨
 > 
@@ -189,7 +200,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    A[올리브영 TOP 10<br/>Playwright 수집] --> B{Python 전일 비교<br/>이벤트 자동 감지}
+    A[H&B TOP 10<br/>Playwright 수집] --> B{Python 전일 비교<br/>이벤트 자동 감지}
     B --> C[(Google Sheets<br/>자동 적재)]
     C --> D[Slack 알림 기반<br/>즉각 기획전 반영]
     
@@ -198,8 +209,6 @@ flowchart LR
     style D fill:#FF006E,stroke:#fff,color:#fff,stroke-width:2px
     style A fill:#FFBE0B,stroke:#333,color:#333,stroke-width:2px
 ```
-
----
 
 <details>
 <summary>💻 <b>Code Snippet — 웹 크롤링 & 자동 적재 Python</b></summary>
@@ -228,3 +237,63 @@ def compare_with_previous(data, previous_lookup):
 ```
 *(GitHub Repository 내 소스 코드 참조)*
 </details>
+
+
+### 7. 11번가 뷰티 AI 개인화 검색 및 추천 서비스 기획 (UX 개편안)
+고객 피부 프로필(26만 명)과 뷰티 브랜드 AI 카탈로그를 연동하여, 단순 목적형 검색을 넘어선 **'초개인화 발견형 탐색'** 경험을 제공하는 검색 개편 전략을 기획했습니다.
+
+**주요 기획 내용 및 기대효과:**
+- **Zero-Query & 스마트 자동완성:** 검색창 터치 즉시 피부 타입(수부지 등) 매칭 상품 노출 및 대화형 롱테일 키워드 제안
+- **Single Feed 통합 피드:** 단일 스크롤 내 'AI 맞춤 상품 + 피부 일치 유저의 찐리뷰 + 커뮤니티(뷰티TALK)'를 결합해 탐색 피로도 최소화
+- **대화형 AI 컨시어지 (11Beauty Advisor):** 자연어(문장형) 피부 고민 검색 시 챗봇이 개입하여 1:1 맞춤 상담 및 크로스셀링 유도
+- **상생 생태계 구축:** 고관여 고객에게 신진/롱테일 브랜드의 적합 상품을 매칭하여 협력사 마케팅 효율 제고
+
+<br>
+
+<!-- 레포지토리 연결 랜딩 버튼 -->
+<a href="https://github.com/taeafilm-boop/11ST-ai-beauty-search" target="_blank">
+  <img src="https://img.shields.io/badge/🔍_프로젝트_상세_보기-181717?style=for-the-badge&logo=github&logoColor=white" alt="프로젝트 상세 보기">
+</a>
+
+<br><br>
+
+```mermaid
+graph TD
+    %% Input Data Section
+    subgraph INPUT [INPUT DATA 자산]
+    A1[고객 정밀 피부 프로필<br/>26만 명: 타입/고민/톤] -->|데이터 연동| C(GEO 추천/검색 엔진)
+    A2[28개 브랜드 AI 카탈로그<br/>정형/비정형 속성/성분] -->|데이터 연동| C
+    end
+
+    %% Process Section (Mobile UI)
+    subgraph PROCESS [PROCESS: 모바일 검색창 UX 혁신]
+    C -->|Zero-Query| D1[① 맞춤형 퀵보드<br/>피부 매칭 상품 자동 노출]
+    C -->|스마트 자동완성| D2[② 대화형 맞춤 검색어<br/>고민기반 가이드 & Q&A]
+    C -->|Single Feed| D3[③ 통합 검색 결과<br/>상품 + 찐리뷰 + 뷰티TALK]
+    C -->|자연어 검색| D4[④ AI 컨시어지 11Beauty Advisor<br/>1:1 상담 및 크로스셀링]
+    end
+
+    %% Output Value Section
+    subgraph OUTPUT [OUTPUT: 비즈니스 가치 창출]
+    D1 & D2 & D3 & D4 --> E1[고객 Value]
+    D1 & D2 & D3 & D4 --> E2[플랫폼 Value]
+    D1 & D2 & D3 & D4 --> E3[셀러/브랜드 Value]
+
+    E1 -->|효과| F1[탐색 피로도 감소<br/>쇼핑 신뢰도 상승]
+    E2 -->|효과| F2[전환율 CVR 상승<br/>체류 시간 DT 증가]
+    E3 -->|효과| F3[롱테일 상품 육성<br/>마케팅 ROI 극대화]
+
+    F1 & F2 & F3 -->|최종 목표| G(11번가 초개인화 뷰티 솔루션 플랫폼화)
+    end
+
+    %% Styling
+    classDef input fill:#e1f5fe,stroke:#01579b,stroke-width:2px;
+    classDef process fill:#fff9c4,stroke:#fbc02d,stroke-width:2px;
+    classDef output fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px;
+    classDef goal fill:#fce4ec,stroke:#c2185b,stroke-width:2px,stroke-dasharray: 5 5;
+
+    class A1,A2 input;
+    class D1,D2,D3,D4 process;
+    class E1,E2,E3,F1,F2,F3 output;
+    class G goal;
+```
