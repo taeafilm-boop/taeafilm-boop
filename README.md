@@ -19,6 +19,17 @@
 
 ---
 
+## 🗂 Portfolio Map
+
+| 섹션 | 한 줄 요약 |
+| :--- | :--- |
+| 🤝 **제휴 (Partnerships)** | 커머스 제휴 · 콘텐츠 커머스 모델 케이스 스터디 3건 (익명화) |
+| 🚀 **서비스 (Services)** | 뷰티파인더 · 홈 레이아웃 시뮬레이터 |
+| 📊 **인사이트 (Insights & Automation)** | 뷰티 뉴스 리포트 · H&B 모니터링 · 트렌드 모니터 |
+| 🎮 **게이미피케이션 (Gamification & Interactive)** | 타로 · 사주 · 관상 · AI 연인 인터랙티브 앱 |
+
+---
+
 ## ⭐ Featured Project
 
 ### 🧴 뷰티파인더 (Beauty Finder) · 11ST AI Beauty Search — PO 대표 사례
@@ -53,19 +64,47 @@
 
 ---
 
-## 📁 Projects
+## 🤝 제휴 (Partnerships)
+
+> 실제 제휴 제안 · 파일럿 실행안을 구조 중심으로 일반화한 **익명화 케이스 스터디**입니다.
+> 특정 기업 · 서비스 · 브랜드명과 수수료 · 정산 · 배송비 등 상업 조건은 담지 않았습니다.
 
 | 프로젝트 | 설명 | 스택 |
 | :--- | :--- | :--- |
-| [**11ST AI Beauty Search — 뷰티파인더 (Beauty Finder)**](https://github.com/taeafilm-boop/11ST-ai-beauty-search) | **PO 대표 사례** — 26만 고객 피부타입 기반 검색 상단 개인화 탐색 · 전성분 AI 속성화 · 일평균 2,000명 / 체류시간 2배↑ ([케이스 스터디](https://github.com/taeafilm-boop/11ST-ai-beauty-search/blob/main/docs/beauty-finder-po-case-study.md)) | 기획 · UX · 데이터 · Mermaid |
-| **Global Beauty 3PL API Case Study** | 해외뷰티 플랫폼 3PL · 해외역직구 상품·주문 연동 — 카탈로그·가격·재고 동기화부터 주문·통관·3PL 출고·CS 예외까지 아키텍처와 PO 체크리스트 | 기획 · 아키텍처 · Mermaid |
-| **Last Mile Quick Beauty Case Study** | 라스트마일 퀵뷰티 서비스 기획 케이스 스터디 — 문제 정의 · 주문 UX · 파트너·물류 연동 구조 · KPI · A/B 검증 가설 | 기획 · UX · KPI · Mermaid |
+| **Last Mile Instant Beauty Case Study** | 라스트마일 즉시배송 뷰티 제휴 케이스 스터디 — 도심 거점 재고·피킹·라이더 배송 모델 · 플랫폼/뷰티 사업자 역할 분담 · 구색 차별화 전략 · 제휴 조건 프레임워크 · 파일럿 공동 KPI | 기획 · 제휴 · UX · KPI · Mermaid |
+| **Global Beauty 3PL API Case Study** | 글로벌 K-뷰티 3PL·역직구 상품·주문 API 연동 케이스 스터디 — 매입 없는 판매수수료 연동 모델 · 상품 카탈로그·리뷰 API 동기화 · 주문 → 통관 → 3PL 출고 → 송장 흐름 · 역할 분담 · 파일럿 체크리스트와 검증 지표 | 기획 · 아키텍처 · 파일럿 · Mermaid |
+| **AI Shorts Curator Model** | AI 쇼츠 큐레이터 모델 — 셀러·브랜드 신청 시 상품 소구점 × 최근 메타밈을 결합(밍글)한 AI 쇼츠 자동 생성·검수·노출, **노출 베이스 + 성과(수수료) 베이스** 정산 설계 · 가드레일 · KPI · PO 체크리스트 | 기획 · 제휴 · 콘텐츠 · Mermaid |
+
+> 📦 위 3건 모두 공개 준비 완료 (저장소 공개 후 링크 연결)
+
+---
+
+## 🚀 서비스 (Services)
+
+| 프로젝트 | 설명 | 스택 |
+| :--- | :--- | :--- |
+| [**뷰티파인더 (Beauty Finder) · 11ST AI Beauty Search**](https://github.com/taeafilm-boop/11ST-ai-beauty-search) | **PO 대표 사례** — 26만 고객 피부타입 기반 검색 상단 개인화 탐색 · 전성분 AI 속성화 · 일평균 2,000명 / 체류시간 2배↑ ([케이스 스터디](https://github.com/taeafilm-boop/11ST-ai-beauty-search/blob/main/docs/beauty-finder-po-case-study.md)) | 기획 · UX · 데이터 · Mermaid |
+| **홈 레이아웃 시뮬레이터 (Home Layout Simulator)** | 평형 도면·내 집 평면도 사진 위에 가구를 실제 크기(cm) 1:1로 배치하고 2D/3D로 확인하는 인터랙티브 웹 앱 — 자석 스냅 · 여유 치수선 · 벽·문·겹침 경고 · 단일 HTML | HTML · CSS · Vanilla JS |
+
+---
+
+## 📊 인사이트 (Insights & Automation)
+
+| 프로젝트 | 설명 | 스택 |
+| :--- | :--- | :--- |
 | [**Beauty MD Report**](https://github.com/taeafilm-boop/beauty-md-report) | 매일 아침 K-뷰티 뉴스를 수집·필터링해 MD 인사이트와 HTML 리포트 초안을 Gmail에 자동 적재 (Gemini + 룰 기반 폴백) | Python · Google News RSS · Gemini API · IMAP · GitHub Actions |
 | [**Olive Young Monitor**](https://github.com/taeafilm-boop/oliveyoung-monitor) | H&B 채널 베스트 TOP10·리뷰 수·프로모션을 Playwright로 수집, 전일 대비 변동 이벤트를 감지해 Google Sheets·메일 초안으로 자동화 | Python · Playwright · BeautifulSoup · Google Sheets API · GitHub Actions |
 | **Commerce Trend Monitor** | 6대 몰(11번가·G마켓·무신사·지그재그·에이블리·올리브영) 뷰티 랭킹 인사이트 + 공개 소스 5곳을 실시간 확인하는 1020 메타 트렌드 모니터 | HTML · Vanilla JS · Flask · requests |
+
+---
+
+## 🎮 게이미피케이션 (Gamification & Interactive)
+
+| 프로젝트 | 설명 | 스택 |
+| :--- | :--- | :--- |
 | **Gamification Fortune Apps** | 조선 타로 마스터 · 도사 고양이 관상손금 리더기 · 쉬운 만세력 & 사주 해설 · 쉬운 이름 오행풀이 · 나만의 AI 연인 시뮬레이터 Lite | HTML · CSS · Vanilla JS · Web Audio |
 
-> 📦 `commerce-trend-monitor`, `gamification-fortune-apps`, `global-beauty-3pl-api-case-study`, `last-mile-quick-beauty-case-study` — 공개 준비 완료 (저장소 공개 후 링크 연결)
+> 📦 공개 준비 완료 (저장소 공개 후 링크 연결): `home-layout-simulator`, `commerce-trend-monitor`, `gamification-fortune-apps` 및 커머스 제휴 케이스 스터디 3건
 
 ---
 
