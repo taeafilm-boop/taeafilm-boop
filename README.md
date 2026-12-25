@@ -21,6 +21,23 @@
 
 ## ⭐ Featured Project
 
+### 🧴 뷰티파인더 (Beauty Finder) · 11ST AI Beauty Search — PO 대표 사례
+
+**26만 명 고객의 피부 타입 정보(타입 · 고민 · 톤)** 를 기반으로, 모바일 **검색 화면 상단**에서
+`내 피부에 맞는 상품`을 바로 탐색하는 개인화 탐색 서비스입니다.
+전성분 데이터를 **AI 크롤링으로 수집·속성화(성분 · 효능 · 효과)** 하고 **28개 브랜드 AI 카탈로그**와 연동해,
+검색어를 넣기 전(Zero-Query)부터 피부 타입별 상품을 매칭합니다.
+
+* **Problem** — 목적형 키워드 검색의 탐색 피로, 피부 타입 · 고민 불일치로 인한 이탈과 구매 실패 우려
+* **Solution** — Zero-Query 맞춤 퀵보드 → 스마트 대화형 자동완성 → 단일 피드 통합 결과 → AI 컨시어지
+* **Role** — 상품 데이터 수집 · 속성 체계 설계, 피부 타입별 매칭 기준 수립, 서비스 기획 · 오픈 · 운영
+* **Outcome** — **일평균 약 2,000명 이용**, **뷰티 상품 탐색 체류시간 2배 이상 증가**
+* **Next Hypothesis** — 통제된 A/B 테스트 · 증분 검증 설계, 리뷰 피부 일치도 필터, 롱테일 · 인디 브랜드 노출 공정성 지표
+
+> 📦 저장소 [`11ST-ai-beauty-search`](https://github.com/taeafilm-boop/11ST-ai-beauty-search) — [PO 케이스 스터디](https://github.com/taeafilm-boop/11ST-ai-beauty-search/blob/main/docs/beauty-finder-po-case-study.md) · [서비스 제안서 전문](https://github.com/taeafilm-boop/11ST-ai-beauty-search#readme)
+
+---
+
 ### 🛋️ 내 집 가구 배치 시뮬레이터 · Home Layout Simulator
 
 평형 도면을 고르거나 **내 집 평면도 사진을 올려서**, 가구를 **실제 크기(cm) 1:1**로 배치하고
@@ -40,13 +57,15 @@
 
 | 프로젝트 | 설명 | 스택 |
 | :--- | :--- | :--- |
-| [**11ST AI Beauty Search**](https://github.com/taeafilm-boop/11ST-ai-beauty-search) | 경쟁사 AI 검색 트렌드 분석과 뷰티 카테고리 AI 개인화 검색·추천 서비스 기획안 (Zero-Query·대화형 컨시어지·통합 피드) | 기획 · UX · Mermaid |
+| [**11ST AI Beauty Search — 뷰티파인더 (Beauty Finder)**](https://github.com/taeafilm-boop/11ST-ai-beauty-search) | **PO 대표 사례** — 26만 고객 피부타입 기반 검색 상단 개인화 탐색 · 전성분 AI 속성화 · 일평균 2,000명 / 체류시간 2배↑ ([케이스 스터디](https://github.com/taeafilm-boop/11ST-ai-beauty-search/blob/main/docs/beauty-finder-po-case-study.md)) | 기획 · UX · 데이터 · Mermaid |
+| **Global Beauty 3PL API Case Study** | 해외뷰티 플랫폼 3PL · 해외역직구 상품·주문 연동 — 카탈로그·가격·재고 동기화부터 주문·통관·3PL 출고·CS 예외까지 아키텍처와 PO 체크리스트 | 기획 · 아키텍처 · Mermaid |
+| **Last Mile Quick Beauty Case Study** | 라스트마일 퀵뷰티 서비스 기획 케이스 스터디 — 문제 정의 · 주문 UX · 파트너·물류 연동 구조 · KPI · A/B 검증 가설 | 기획 · UX · KPI · Mermaid |
 | [**Beauty MD Report**](https://github.com/taeafilm-boop/beauty-md-report) | 매일 아침 K-뷰티 뉴스를 수집·필터링해 MD 인사이트와 HTML 리포트 초안을 Gmail에 자동 적재 (Gemini + 룰 기반 폴백) | Python · Google News RSS · Gemini API · IMAP · GitHub Actions |
 | [**Olive Young Monitor**](https://github.com/taeafilm-boop/oliveyoung-monitor) | H&B 채널 베스트 TOP10·리뷰 수·프로모션을 Playwright로 수집, 전일 대비 변동 이벤트를 감지해 Google Sheets·메일 초안으로 자동화 | Python · Playwright · BeautifulSoup · Google Sheets API · GitHub Actions |
 | **Commerce Trend Monitor** | 6대 몰(11번가·G마켓·무신사·지그재그·에이블리·올리브영) 뷰티 랭킹 인사이트 + 공개 소스 5곳을 실시간 확인하는 1020 메타 트렌드 모니터 | HTML · Vanilla JS · Flask · requests |
 | **Gamification Fortune Apps** | 조선 타로 마스터 · 도사 고양이 관상손금 리더기 · 쉬운 만세력 & 사주 해설 · 쉬운 이름 오행풀이 · 나만의 AI 연인 시뮬레이터 Lite | HTML · CSS · Vanilla JS · Web Audio |
 
-> 📦 `commerce-trend-monitor`, `gamification-fortune-apps` — 공개 준비 완료 (저장소 공개 후 링크 연결)
+> 📦 `commerce-trend-monitor`, `gamification-fortune-apps`, `global-beauty-3pl-api-case-study`, `last-mile-quick-beauty-case-study` — 공개 준비 완료 (저장소 공개 후 링크 연결)
 
 ---
 
