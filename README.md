@@ -78,18 +78,18 @@ Six new public repositories in December 2026 — interactive web products, monit
 
 ```mermaid
 flowchart LR
-    subgraph STRATEGY[1 · MD & Category Strategy]
+    subgraph STRATEGY["1 · MD & Category Strategy"]
         A1["Beauty · Health Category Leadership<br/>Skincare · Men's Grooming · Cleansing · Sun Care"]
         A2["Sourcing · Promotions · CRM<br/>Braze personalization · growth campaigns"]
     end
 
-    subgraph DATA[2 · Data & Automation]
+    subgraph DATA["2 · Data & Automation"]
         B1["Python pipelines<br/>beauty-md-report · oliveyoung-monitor"]
         B2["Ranking & trend monitors<br/>commerce-trend-monitor"]
         B3["Analytics stack<br/>SQL · Tableau · ADsP · SQLD"]
     end
 
-    subgraph PRODUCT[3 · Product, AI & Partnerships]
+    subgraph PRODUCT["3 · Product, AI & Partnerships"]
         C1["Flagship PO case<br/>11ST-ai-beauty-search — Beauty Finder"]
         C2["Interactive web products<br/>home-layout-simulator · gamification-fortune-apps"]
         C3["Partnership & business models<br/>last-mile quick beauty · global 3PL API · AI shorts curator"]
@@ -104,10 +104,10 @@ flowchart LR
     B3 --> C1
 
     classDef strategy fill:#fdf2f8,stroke:#be185d,color:#831843;
-    classDef data fill:#eff6ff,stroke:#1d4ed8,color:#1e3a8a;
+    classDef analytics fill:#eff6ff,stroke:#1d4ed8,color:#1e3a8a;
     classDef product fill:#f5f3ff,stroke:#6d28d9,color:#4c1d95;
     class A1,A2 strategy;
-    class B1,B2,B3 data;
+    class B1,B2,B3 analytics;
     class C1,C2,C3 product;
 ```
 
